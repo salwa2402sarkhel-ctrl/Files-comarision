@@ -1,0 +1,5 @@
+{
+  "name": "Excel File Comparator",
+  "description": "An application for accountants to compare two similar Excel files based on a selected date. It calculates totals, identifies discrepancies if sums don't match, and uses AI to explain the differences.",
+  "requestFramePermissions": []
+}
